@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/murikibhavana-dev/Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [1582-special-positions-in-a-binary-matrix](https://github.com/murikibhavana-dev/Leetcode/tree/master/1582-special-positions-in-a-binary-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -21,4 +22,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/murikibhavana-dev/Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [1582-special-positions-in-a-binary-matrix](https://github.com/murikibhavana-dev/Leetcode/tree/master/1582-special-positions-in-a-binary-matrix) |
 <!---LeetCode Topics End-->
