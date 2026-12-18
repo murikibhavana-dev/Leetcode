@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/murikibhavana-dev/Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/murikibhavana-dev/Leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/murikibhavana-dev/Leetcode/tree/master/1582-special-positions-in-a-binary-matrix) |
 ## Hash Table
 |  |
@@ -22,5 +23,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/murikibhavana-dev/Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/murikibhavana-dev/Leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/murikibhavana-dev/Leetcode/tree/master/1582-special-positions-in-a-binary-matrix) |
+## Binary Search
+|  |
+| ------- |
+| [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/murikibhavana-dev/Leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
+## Prefix Sum
+|  |
+| ------- |
+| [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/murikibhavana-dev/Leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
+## Ordered Set
+|  |
+| ------- |
+| [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/murikibhavana-dev/Leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 <!---LeetCode Topics End-->
