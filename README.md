@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/murikibhavana-dev/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/murikibhavana-dev/Leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/murikibhavana-dev/Leetcode/tree/master/1582-special-positions-in-a-binary-matrix) |
+| [2500-delete-greatest-value-in-each-row](https://github.com/murikibhavana-dev/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3033-modify-the-matrix](https://github.com/murikibhavana-dev/Leetcode/tree/master/3033-modify-the-matrix) |
 ## Hash Table
 |  |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/murikibhavana-dev/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/murikibhavana-dev/Leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/murikibhavana-dev/Leetcode/tree/master/1582-special-positions-in-a-binary-matrix) |
+| [2500-delete-greatest-value-in-each-row](https://github.com/murikibhavana-dev/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3033-modify-the-matrix](https://github.com/murikibhavana-dev/Leetcode/tree/master/3033-modify-the-matrix) |
 ## Binary Search
 |  |
@@ -39,4 +41,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/murikibhavana-dev/Leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
+## Sorting
+|  |
+| ------- |
+| [2500-delete-greatest-value-in-each-row](https://github.com/murikibhavana-dev/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2500-delete-greatest-value-in-each-row](https://github.com/murikibhavana-dev/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
+## Simulation
+|  |
+| ------- |
+| [2500-delete-greatest-value-in-each-row](https://github.com/murikibhavana-dev/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 <!---LeetCode Topics End-->
