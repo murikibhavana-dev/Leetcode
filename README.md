@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/murikibhavana-dev/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/murikibhavana-dev/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0389-find-the-difference](https://github.com/murikibhavana-dev/Leetcode/tree/master/0389-find-the-difference) |
 ## Matrix
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/murikibhavana-dev/Leetcode/tree/master/0389-find-the-difference) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/murikibhavana-dev/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 ## Heap (Priority Queue)
 |  |
@@ -84,4 +86,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/murikibhavana-dev/Leetcode/tree/master/0002-add-two-numbers) |
+## String
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/murikibhavana-dev/Leetcode/tree/master/0389-find-the-difference) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/murikibhavana-dev/Leetcode/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
