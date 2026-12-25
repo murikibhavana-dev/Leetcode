@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/murikibhavana-dev/Leetcode/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/murikibhavana-dev/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0541-reverse-string-ii](https://github.com/murikibhavana-dev/Leetcode/tree/master/0541-reverse-string-ii) |
 ## Array
 |  |
 | ------- |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/murikibhavana-dev/Leetcode/tree/master/0389-find-the-difference) |
+| [0541-reverse-string-ii](https://github.com/murikibhavana-dev/Leetcode/tree/master/0541-reverse-string-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
