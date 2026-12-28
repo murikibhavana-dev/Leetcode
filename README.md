@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/murikibhavana-dev/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/murikibhavana-dev/Leetcode/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/murikibhavana-dev/Leetcode/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/murikibhavana-dev/Leetcode/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0328-odd-even-linked-list](https://github.com/murikibhavana-dev/Leetcode/tree/master/0328-odd-even-linked-list) |
 | [0707-design-linked-list](https://github.com/murikibhavana-dev/Leetcode/tree/master/0707-design-linked-list) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/murikibhavana-dev/Leetcode/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/murikibhavana-dev/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/murikibhavana-dev/Leetcode/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/murikibhavana-dev/Leetcode/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0389-find-the-difference](https://github.com/murikibhavana-dev/Leetcode/tree/master/0389-find-the-difference) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
@@ -82,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/murikibhavana-dev/Leetcode/tree/master/0146-lru-cache) |
 | [0707-design-linked-list](https://github.com/murikibhavana-dev/Leetcode/tree/master/0707-design-linked-list) |
 | [1472-design-browser-history](https://github.com/murikibhavana-dev/Leetcode/tree/master/1472-design-browser-history) |
 ## Math
@@ -110,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Doubly-Linked List
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/murikibhavana-dev/Leetcode/tree/master/0146-lru-cache) |
 | [1472-design-browser-history](https://github.com/murikibhavana-dev/Leetcode/tree/master/1472-design-browser-history) |
 ## Data Stream
 |  |
