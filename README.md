@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0328-odd-even-linked-list](https://github.com/murikibhavana-dev/Leetcode/tree/master/0328-odd-even-linked-list) |
 | [0707-design-linked-list](https://github.com/murikibhavana-dev/Leetcode/tree/master/0707-design-linked-list) |
 | [1472-design-browser-history](https://github.com/murikibhavana-dev/Leetcode/tree/master/1472-design-browser-history) |
+| [1670-design-front-middle-back-queue](https://github.com/murikibhavana-dev/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 ## Two Pointers
 |  |
 | ------- |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0599-minimum-index-sum-of-two-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [1472-design-browser-history](https://github.com/murikibhavana-dev/Leetcode/tree/master/1472-design-browser-history) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/murikibhavana-dev/Leetcode/tree/master/1582-special-positions-in-a-binary-matrix) |
+| [1670-design-front-middle-back-queue](https://github.com/murikibhavana-dev/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/murikibhavana-dev/Leetcode/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/murikibhavana-dev/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3033-modify-the-matrix](https://github.com/murikibhavana-dev/Leetcode/tree/master/3033-modify-the-matrix) |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/murikibhavana-dev/Leetcode/tree/master/0146-lru-cache) |
 | [0707-design-linked-list](https://github.com/murikibhavana-dev/Leetcode/tree/master/0707-design-linked-list) |
 | [1472-design-browser-history](https://github.com/murikibhavana-dev/Leetcode/tree/master/1472-design-browser-history) |
+| [1670-design-front-middle-back-queue](https://github.com/murikibhavana-dev/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 ## Math
 |  |
 | ------- |
@@ -115,8 +118,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/murikibhavana-dev/Leetcode/tree/master/0146-lru-cache) |
 | [1472-design-browser-history](https://github.com/murikibhavana-dev/Leetcode/tree/master/1472-design-browser-history) |
+| [1670-design-front-middle-back-queue](https://github.com/murikibhavana-dev/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 ## Data Stream
 |  |
 | ------- |
 | [1472-design-browser-history](https://github.com/murikibhavana-dev/Leetcode/tree/master/1472-design-browser-history) |
+| [1670-design-front-middle-back-queue](https://github.com/murikibhavana-dev/Leetcode/tree/master/1670-design-front-middle-back-queue) |
+## Queue
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/murikibhavana-dev/Leetcode/tree/master/1670-design-front-middle-back-queue) |
 <!---LeetCode Topics End-->
