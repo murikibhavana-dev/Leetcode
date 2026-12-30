@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1472-design-browser-history](https://github.com/murikibhavana-dev/Leetcode/tree/master/1472-design-browser-history) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/murikibhavana-dev/Leetcode/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1670-design-front-middle-back-queue](https://github.com/murikibhavana-dev/Leetcode/tree/master/1670-design-front-middle-back-queue) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/murikibhavana-dev/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/murikibhavana-dev/Leetcode/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/murikibhavana-dev/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3033-modify-the-matrix](https://github.com/murikibhavana-dev/Leetcode/tree/master/3033-modify-the-matrix) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0389-find-the-difference](https://github.com/murikibhavana-dev/Leetcode/tree/master/0389-find-the-difference) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/murikibhavana-dev/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Matrix
 |  |
 | ------- |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/murikibhavana-dev/Leetcode/tree/master/0389-find-the-difference) |
 | [0541-reverse-string-ii](https://github.com/murikibhavana-dev/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/murikibhavana-dev/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -133,4 +136,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0097-interleaving-string](https://github.com/murikibhavana-dev/Leetcode/tree/master/0097-interleaving-string) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/murikibhavana-dev/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
