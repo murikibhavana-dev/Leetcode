@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/murikibhavana-dev/Leetcode/tree/master/0001-two-sum) |
+| [0039-combination-sum](https://github.com/murikibhavana-dev/Leetcode/tree/master/0039-combination-sum) |
 | [0073-set-matrix-zeroes](https://github.com/murikibhavana-dev/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/murikibhavana-dev/Leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
@@ -140,4 +141,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/murikibhavana-dev/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/murikibhavana-dev/Leetcode/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
