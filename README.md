@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/murikibhavana-dev/Leetcode/tree/master/0001-two-sum) |
 | [0039-combination-sum](https://github.com/murikibhavana-dev/Leetcode/tree/master/0039-combination-sum) |
 | [0073-set-matrix-zeroes](https://github.com/murikibhavana-dev/Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0229-majority-element-ii](https://github.com/murikibhavana-dev/Leetcode/tree/master/0229-majority-element-ii) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/murikibhavana-dev/Leetcode/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [1472-design-browser-history](https://github.com/murikibhavana-dev/Leetcode/tree/master/1472-design-browser-history) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/murikibhavana-dev/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/murikibhavana-dev/Leetcode/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0229-majority-element-ii](https://github.com/murikibhavana-dev/Leetcode/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/murikibhavana-dev/Leetcode/tree/master/0389-find-the-difference) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/murikibhavana-dev/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/murikibhavana-dev/Leetcode/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/murikibhavana-dev/Leetcode/tree/master/0389-find-the-difference) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/murikibhavana-dev/Leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 ## Heap (Priority Queue)
@@ -140,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/murikibhavana-dev/Leetcode/tree/master/0229-majority-element-ii) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/murikibhavana-dev/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Backtracking
 |  |
@@ -149,4 +153,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/murikibhavana-dev/Leetcode/tree/master/1791-find-center-of-star-graph) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/murikibhavana-dev/Leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
