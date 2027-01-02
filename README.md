@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0097-interleaving-string](https://github.com/murikibhavana-dev/Leetcode/tree/master/0097-interleaving-string) |
 | [0389-find-the-difference](https://github.com/murikibhavana-dev/Leetcode/tree/master/0389-find-the-difference) |
+| [0516-longest-palindromic-subsequence](https://github.com/murikibhavana-dev/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0541-reverse-string-ii](https://github.com/murikibhavana-dev/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/murikibhavana-dev/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0097-interleaving-string](https://github.com/murikibhavana-dev/Leetcode/tree/master/0097-interleaving-string) |
+| [0516-longest-palindromic-subsequence](https://github.com/murikibhavana-dev/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 ## Counting
 |  |
 | ------- |
