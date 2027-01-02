@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/murikibhavana-dev/Leetcode/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/murikibhavana-dev/Leetcode/tree/master/0389-find-the-difference) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [1796-second-largest-digit-in-a-string](https://github.com/murikibhavana-dev/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/murikibhavana-dev/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Matrix
 |  |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/murikibhavana-dev/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0541-reverse-string-ii](https://github.com/murikibhavana-dev/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/murikibhavana-dev/Leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [1796-second-largest-digit-in-a-string](https://github.com/murikibhavana-dev/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/murikibhavana-dev/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Bit Manipulation
 |  |
